@@ -1,0 +1,22 @@
+export const Colors = {
+  inkBlack: '#001524',
+  stormyTeal: '#15616d',
+  papayaWhip: '#ffecd1',
+  vividTangerine: '#ff7d00',
+  brandy: '#78290f',
+
+  background: '#001524',
+  card: '#15616d',
+  cardLight: '#0e4a54',
+  border: '#15616d',
+  text: '#ffecd1',
+  textMuted: 'rgba(255, 236, 209, 0.6)',
+  textFaint: 'rgba(255, 236, 209, 0.4)',
+  shadow: '#001524',
+  overlay: 'rgba(0, 21, 36, 0.7)',
+  income: '#ff7d00',
+  expense: '#78290f',
+  positive: '#ff7d00',
+  negative: '#78290f',
+  inactive: 'rgba(255, 236, 209, 0.5)',
+};
