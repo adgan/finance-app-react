@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Finance Tracker",
+    "slug": "adgan-net-finance-tracker",
+    "owner": "adgan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "net.adgan.finance-tracker",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "net.adgan.finance_tracker",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "adgan-net-finance-tracker"
+      }
+    }
+  }
+}
